@@ -6,10 +6,10 @@ from PIL import Image, ImageTk
 
 
 def create_qr():
-    str = pyperclip.paste()
-    text_label.config(text=str)
+    text = pyperclip.paste()
+    text_label.config(text=text)
 
-    img = qrcode.make(str)
+    img = qrcode.make(text)
     scale = 1
 
     w, h = img.size
